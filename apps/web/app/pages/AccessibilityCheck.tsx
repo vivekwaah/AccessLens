@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-export function Welcome() {
+export function AccessibilityCheck() {
   const [url, setUrl] = useState("");
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
