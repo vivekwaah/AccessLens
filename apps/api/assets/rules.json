@@ -1,0 +1,56 @@
+[
+  {
+    "id": "font-size-minimum",
+    "description": "Ensure font size is at least 16px for readability",
+    "selector": "*",
+    "check": {
+      "type": "style",
+      "property": "font-size",
+      "condition": ">=16px"
+    },
+    "severity": "medium"
+  },
+  {
+    "id": "font-color-contrast",
+    "description": "Avoid light gray text for better contrast",
+    "selector": "*",
+    "check": {
+      "type": "style",
+      "property": "color",
+      "condition": "!=#ccc"
+    },
+    "severity": "high"
+  },
+  {
+    "id": "button-aria-label",
+    "description": "Buttons must have aria-label for accessibility",
+    "selector": "button",
+    "check": {
+      "type": "attribute",
+      "attribute": "aria-label",
+      "condition": "exists"
+    },
+    "severity": "high"
+  },
+  {
+    "id": "image-alt",
+    "description": "Images must have alt attributes",
+    "selector": "img",
+    "check": {
+      "type": "attribute",
+      "attribute": "alt",
+      "condition": "exists"
+    },
+    "severity": "high"
+  },
+  {
+    "id": "link-text",
+    "description": "Links should have descriptive text",
+    "selector": "a",
+    "check": {
+      "type": "text",
+      "condition": "not-empty"
+    },
+    "severity": "medium"
+  }
+]
